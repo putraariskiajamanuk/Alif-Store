@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Products - onshop.lip</title>
+    <link rel="stylesheet" href="apps.css">
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+</head>
+<body>
+    <nav class="sidebar close">
+       <header>
+        <div class="image-text">
+            <span class="image">
+                <img src="logo.jpg" alt="logo">
+            </span>
+            <div class="text header-text">
+                <span class="name">onshop.lip
+                    <span class="profession">marketplace modern</span>
+                </span>
+            </div>
+        </div>
+        <i class='bx bx-chevron-right toggle'></i>
+       </header>
+       <div class="menu-bar">
+        <div class="menu">
+            <ul class="menu-links">
+                <li class="search-box">
+                    <a href="#">
+                        <i class='bx bx-search icon'></i> 
+                        <input type="search" placeholder="search...">
+                    </a>
+                </li>
+                <li class="nav-links">
+                    <a href="halaman satu.html">
+                        <i class='bx bx-home icon'></i> 
+                        <span class="text nav-text">home</span>
+                    </a>
+                </li>
+                <li class="nav-links">
+                    <a href="dasborad.html">
+                        <i class='bx bx-grid-alt icon'></i> 
+                        <span class="text nav-text">Dashboard</span>
+                    </a>
+                </li>
+                <li class="nav-links">
+                    <a href="#" style="position: relative;">
+                        <i id="cartIcon" class='bx bx-cart icon'></i>
+                        <span id="cartBadge" class="cart-badge">0</span>
+                        <span class="text nav-text">keranjang</span>
+                    </a>
+                </li>
+                <li class="nav-links">
+                    <a href="halaman pembayaran.html">
+                     <i class='bx bx-wallet icon'></i> 
+                        <span class="text nav-text">pembayaran</span>
+                    </a>
+                </li>
+                <li class="nav-links">
+                    <a href="#">
+                        <i class='bx bx-bell icon'></i> 
+                        <span class="text nav-text">notification</span>
+                    </a>
+                </li>
+                <li class="nav-links">
+                    <a href="#">
+                        <i class='bx bx-message icon'></i> 
+                        <span class="text nav-text">contact</span>
+                    </a>
+                </li>
+            </ul>
+        </div>
+        <div class="bottom-content">
+            <li class="">
+                <a href="#">
+                    <i class='bx bx-log-out icon'></i>
+                    <span class="text nav-text">logout</span>
+                </a>
+            </li>
+        </div>
+       </div>
+        <li class="mode">
+            <div class="moon-sun">
+                <i class='bx bx-moon icon moon'></i> 
+                <i class='bx bx-sun icon sun'></i> 
+            </div>
+            <span class="mode-text text">Dark mode</span>
+            <div class="toggle-switch">
+                <button class="switch"></button>
+            </div>
+       </li>
+    </nav>
+      <section class="home-section">
+        <div class="home-content">
+             <i class='bx bx-menu' onclick="toggleSidebarDashboard()"></i>
+            <span class="text">Dashboard Overview</span>
+        </div>
+        <div class="quick-actions">
+                        <button class="action-btn" onclick="window.location.href='produck.html'">
+                <i class='bx bx-plus-circle'></i>
+                Add Product
+            </button>
+            <button class="action-btn" onclick="alert('View Orders')">
+                <i class='bx bx-package'></i>
+                View Orders
+            </button>
+            <button class="action-btn" onclick="alert('Customer List')">
+                <i class='bx bx-user-circle'></i>
+                Customers
+            </button>
+            <button class="action-btn" onclick="alert('Reports')">
+                <i class='bx bx-bar-chart-alt-2'></i>
+                Reports
+            </button>
+        </div>
+        <div class="stats-container">
+            <div class="stat-card">
+                <div class="stat-icon">
+                    <i class='bx bx-shopping-bag'></i>
+                </div>
+                <div class="stat-info">
+                    <h3>Total Orders</h3>
+                    <div class="stat-number">1,284</div>
+                    <div class="stat-change up">
+                        <i class='bx bx-up-arrow-alt'></i>
+                        <span>+8.2% from last month</span>
+                    </div>
+                </div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-icon">
+                    <i class='bx bx-user-check'></i>
+                </div>
+                <div class="stat-info">
+                    <h3>Total Customers</h3>
+                    <div class="stat-number">8,549</div>
+                    <div class="stat-change up">
+                        <i class='bx bx-up-arrow-alt'></i>
+                        <span>+15.3% from last month</span>
+                    </div>
+                </div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-icon">
+                    <i class='bx bx-package'></i>
+                </div>
+                <div class="stat-info">
+                    <h3>Total Products</h3>
+                    <div class="stat-number">342</div>
+                    <div class="stat-change down">
+                        <i class='bx bx-down-arrow-alt'></i>
+                        <span>-2.1% from last month</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+                <div class="charts-section">
+            <div class="chart-card">
+                <h3>Revenue Overview</h3>
+                <div class="chart-placeholder">
+                    <i class='bx bx-line-chart' style="font-size: 48px; margin-right: 10px;"></i>
+                    Chart placeholder - Integrate with Chart.js or similar
+                </div>
+            </div>
+
+            <div class="chart-card">
+                <h3>Sales by Category</h3>
+                <div class="chart-placeholder">
+                    <i class='bx bx-pie-chart-alt-2' style="font-size: 48px; margin-right: 10px;"></i>
+                    Chart placeholder
+                </div>
+                   <div class="recent-orders">
+                    <h3>Recent Orders</h3>
+            <table class="order-table">
+                <thead>
+                    <tr>
+                        <th>Order ID</th>
+                        <th>Customer</th>
+                        <th>Product</th>
+                        <th>Amount</th>
+                        <th>Status</th>
+                        <th>Date</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>#ORD-001</td>
+                        <td>John Doe</td>
+                        <td>Wireless Headphones</td>
+                        <td>Rp 1.299.000</td>
+                        <td><span class="order-status status-completed">Completed</span></td>
+                        <td>Dec 08, 2025</td>
+                    </tr>
+                    <tr>
+                        <td>#ORD-002</td>
+                        <td>Jane Smith</td>
+                        <td>Smart Watch</td>
+                        <td>Rp 2.499.000</td>
+                        <td><span class="order-status status-processing">Processing</span></td>
+                        <td>Dec 08, 2025</td>
+                    </tr>
+                    <tr>
+                        <td>#ORD-003</td>
+                        <td>Mike Johnson</td>
+                        <td>Premium Hoodie</td>
+                        <td>Rp 320.000</td>
+                        <td><span class="order-status status-pending">Pending</span></td>
+                        <td>Dec 07, 2025</td>
+                    </tr>
+                    <tr>
+                        <td>#ORD-004</td>
+                        <td>Sarah Williams</td>
+                        <td>Travel Backpack</td>
+                        <td>Rp 380.000</td>
+                        <td><span class="order-status status-completed">Completed</span></td>
+                        <td>Dec 07, 2025</td>
+                    </tr>
+                    <tr>
+                        <td>#ORD-005</td>
+                        <td>David Brown</td>
+                        <td>Classic Sneakers</td>
+                        <td>Rp 450.000</td>
+                        <td><span class="order-status status-cancelled">Cancelled</span></td>
+                        <td>Dec 06, 2025</td>
+                    </tr>
+                </tbody>
+            </table>
+
+                   </div>
+            </div>
+        </div>
+            </div>
+      </section>
+        </div>
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,701 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Products - onshop.lip</title>
+    <link rel="stylesheet" href="apps.css">
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+</head>
+<body>
+    <nav class="sidebar close">
+       <header>
+        <div class="image-text">
+            <span class="image">
+                <img src="logo.jpg" alt="logo">
+            </span>
+            <div class="text header-text">
+                <span class="name">onshop.lip
+                    <span class="profession">marketplace modern</span>
+                </span>
+            </div>
+        </div>
+        <i class='bx bx-chevron-right toggle'></i>
+       </header>
+       <div class="menu-bar">
+        <div class="menu">
+            <ul class="menu-links">
+                <li class="search-box">
+                    <a href="#">
+                        <i class='bx bx-search icon'></i> 
+                        <input type="search" placeholder="search...">
+                    </a>
+                </li>
+                <li class="nav-links">
+                    <a href="halaman satu.html">
+                        <i class='bx bx-home icon'></i> 
+                        <span class="text nav-text">home</span>
+                    </a>
+                </li>
+                <li class="nav-links">
+                    <a href="dasborad.html">
+                        <i class='bx bx-grid-alt icon'></i> 
+                        <span class="text nav-text">Dashboard</span>
+                    </a>
+                </li>
+                <li class="nav-links">
+                    <a href="#" style="position: relative;">
+                        <i id="cartIcon" class='bx bx-cart icon'></i>
+                        <span id="cartBadge" class="cart-badge">0</span>
+                        <span class="text nav-text">keranjang</span>
+                    </a>
+                </li>
+                <li class="nav-links">
+                    <a href="halaman pembayaran.html">
+                     <i class='bx bx-wallet icon'></i> 
+                        <span class="text nav-text">pembayaran</span>
+                    </a>
+                </li>
+                <li class="nav-links">
+                    <a href="#">
+                        <i class='bx bx-bell icon'></i> 
+                        <span class="text nav-text">notification</span>
+                    </a>
+                </li>
+                <li class="nav-links">
+                    <a href="#">
+                        <i class='bx bx-message icon'></i> 
+                        <span class="text nav-text">contact</span>
+                    </a>
+                </li>
+            </ul>
+        </div>
+        <div class="bottom-content">
+            <li class="">
+                <a href="#">
+                    <i class='bx bx-log-out icon'></i>
+                    <span class="text nav-text">logout</span>
+                </a>
+            </li>
+        </div>
+       </div>
+        <li class="mode">
+            <div class="moon-sun">
+                <i class='bx bx-moon icon moon'></i> 
+                <i class='bx bx-sun icon sun'></i> 
+            </div>
+            <span class="mode-text text">Dark mode</span>
+            <div class="toggle-switch">
+                <button class="switch"></button>
+            </div>
+       </li>
+    </nav>
+
+    <section class="home">
+        <div class="product-container">
+            
+            <!-- Product Card 1 -->
+            <div class="product-card" data-id="1">
+                <div class="product-image">
+                    <img src="drip set.jpg" alt="T-Shirt">
+                    <button class="wishlist-btn" onclick="toggleWishlist(this)">
+                        <i class='bx bx-heart'></i>
+                    </button>
+                </div>
+                <div class="product-info">
+                    <h3 class="product-title">Outfit dripp dril US</h3>
+                    <p class="product-description">cocok untuk anda yang ingin ke OBLOCK.</p>
+                    <div class="product-price">
+                        <span class="current-price">Rp 10.000.000</span>
+                    </div>
+                    <div class="product-actions">
+                        <button class="add-to-cart-btn" onclick="addToCart(this)">
+                            <i class=''>Beli sekarang</i> 
+                        </button>
+                        <button class="quick-view-btn" onclick="quickView(this)">
+                            <i class='bx bx-cart'></i> 
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Product Card 2 -->
+            <div class="product-card" data-id="2">
+                <div class="product-image">
+                    <img src="hodie bulu.jpg" alt="Hoodie">
+                    <button class="wishlist-btn" onclick="toggleWishlist(this)">
+                        <i class='bx bx-heart'></i>
+                    </button>
+                </div>
+                <div class="product-info">
+                    <h3 class="product-title">streetwear Hoodie</h3>
+                    <p class="product-description">Hoodie dengan desain grafis unik untuk gaya streetwear dan hoodie ini di buat dengan bahan yang teball dan berkualitas jai cocok di cuaca dingin.</p>
+                    <div class="product-price">
+                        <span class="current-price">Rp 3.000.000</span>
+                    </div>
+                    <div class="product-actions">
+                        <button class="add-to-cart-btn" onclick="addToCart(this)">
+                            <i class=''>Beli sekarang</i> 
+                        </button>
+                        <button class="quick-view-btn" onclick="quickView(this)">
+                            <i class='bx bx-cart'></i> 
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Product Card 3 -->
+            <div class="product-card" data-id="3">
+                <div class="product-image">
+                    <img src="jaket gelembung.jpg" alt="Sneakers">
+                    <button class="wishlist-btn" onclick="toggleWishlist(this)">
+                        <i class='bx bx-heart'></i>
+                    </button>
+                </div>
+                <div class="product-info">
+                    <h3 class="product-title">Jaket Gelembung</h3>
+                    <p class="product-description">jaket yang tebal cocok di berbagai cuaca.</p>
+                    <div class="product-price">
+                        <span class="current-price">Rp 450.000</span>
+                    </div>
+                    <div class="product-actions">
+                        <button class="add-to-cart-btn" onclick="addToCart(this)">
+                            <i class=''>Beli sekarang</i> 
+                        </button>
+                        <button class="quick-view-btn" onclick="quickView(this)">
+                            <i class='bx bx-cart'></i> 
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Product Card 4 -->
+            <div class="product-card" data-id="4">
+                <div class="product-image">
+                    <img src="ESP23.jpg" alt="Backpack">
+                    <button class="wishlist-btn" onclick="toggleWishlist(this)">
+                        <i class='bx bx-heart'></i>
+                    </button>
+                </div>
+                <div class="product-info">
+                    <h3 class="product-title">ESP23</h3>
+                    <p class="product-description">Microkontroler? otak komputer tapi versi mini yang cocok untuk pembangunan program cocok juga untuk pemula.</p>
+                    <div class="product-price">
+                        <span class="current-price">Rp 900.000</span>
+                    </div>
+                    <div class="product-actions">
+                        <button class="add-to-cart-btn" onclick="addToCart(this)">
+                            <i class=''>Beli sekarang</i> 
+                        </button>
+                        <button class="quick-view-btn" onclick="quickView(this)">
+                            <i class='bx bx-cart'></i> 
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Product Card 5 -->
+            <div class="product-card" data-id="5">
+                <div class="product-image">
+                    <img src="Raspberry Pi 4 Pinout,.jpg" alt="Headphones">
+                    <button class="wishlist-btn" onclick="toggleWishlist(this)">
+                        <i class='bx bx-heart'></i>
+                    </button>
+                </div>
+                <div class="product-info">
+                    <h3 class="product-title">Raspberry Pi 4 Pinout,</h3>
+                    <p class="product-description">tata letak 40 pin pada header J8 yang menyediakan akses ke berbagai fungsi, termasuk pin daya (5V, 3.3V, GND) untuk komponen eksternal, pin GPIO serbaguna (input/output digital), dan pin untuk antarmuka komunikasi serial (UART, I2C, SPI), serta pin untuk layar (DSI), kamera (CSI), dan audio, memungkinkan Raspberry Pi 4 berinteraksi dengan dunia luar melalui proyek elektronika dan IoT. .</p>
+                    <div class="product-price">
+                        <span class="current-price">Rp 1.299.000</span>
+                    </div>
+                    <div class="product-actions">
+                        <button class="add-to-cart-btn" onclick="addToCart(this)">
+                            <i class=''>Beli sekarang</i> 
+                        </button>
+                        <button class="quick-view-btn" onclick="quickView(this)">
+                            <i class='bx bx-cart'></i> 
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Product Card 6 -->
+            <div class="product-card" data-id="6">
+                <div class="product-image">
+                    <img src="puma speedcat.jpg" alt="Watch">
+                    <button class="wishlist-btn" onclick="toggleWishlist(this)">
+                        <i class='bx bx-heart'></i>
+                    </button>
+                </div>
+                <div class="product-info">
+                    <h3 class="product-title">puma speedcat</h3>
+                    <p class="product-description">sepatu yang cocok untuk jalan santai dan di buat dengan bahan berkualitas.</p>
+                    <div class="product-price">
+                        <span class="current-price">Rp 2.499.000</span>
+                    </div>
+                    <div class="product-actions">
+                        <button class="add-to-cart-btn" onclick="addToCart(this)">
+                            <i class=''>Beli sekarang</i> 
+                        </button>
+                        <button class="quick-view-btn" onclick="quickView(this)">
+                            <i class='bx bx-cart'></i> 
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Product Card 7 -->
+            <div class="product-card" data-id="7">
+                <div class="product-image">
+                    <img src="Denim Tears blue.jpg" alt="Sunglasses">
+                    <button class="wishlist-btn" onclick="toggleWishlist(this)">
+                        <i class='bx bx-heart'></i>
+                    </button>
+                </div>
+                <div class="product-info">
+                    <h3 class="product-title">Denim Tears blue</h3>
+                    <p class="product-description">celana us drip style.</p>
+                    <div class="product-price">
+                        <span class="current-price">Rp 399.000</span>
+                    </div>
+                    <div class="product-actions">
+                        <button class="add-to-cart-btn" onclick="addToCart(this)">
+                            <i class=''>Beli sekarang</i> 
+                        </button>
+                        <button class="quick-view-btn" onclick="quickView(this)">
+                            <i class='bx bx-cart'></i> 
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Product Card 8 -->
+            <div class="product-card" data-id="8">
+                <div class="product-image">
+                    <img src="Sensor ultrasonicos.jpg" alt="Jacket">
+                    <button class="wishlist-btn" onclick="toggleWishlist(this)">
+                        <i class='bx bx-heart'></i>
+                    </button>
+                </div>
+                <div class="product-info">
+                    <h3 class="product-title">Sensor ultrasonicos</h3>
+                    <p class="product-description">alat yang mengukur jarak atau mendeteksi objek dengan mengirimkan gelombang suara frekuensi tinggi (ultrasonik, tak terdengar manusia) dan menerima pantulannya, lalu menghitung jarak berdasarkan waktu tempuh gelombang tersebut.</p>
+                    <div class="product-price">
+                        <span class="current-price">Rp 850.000</span>
+                    </div>
+                    <div class="product-actions">
+                        <button class="add-to-cart-btn" onclick="addToCart(this)">
+                            <i class=''>Beli sekarang</i> 
+                        </button>
+                        <button class="quick-view-btn" onclick="quickView(this)">
+                            <i class='bx bx-cart'></i> 
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Product Card 9 -->
+            <div class="product-card" data-id="9">
+                <div class="product-image">
+                    <img src="solder.jpg" alt="Cap">
+                    <button class="wishlist-btn" onclick="toggleWishlist(this)">
+                        <i class='bx bx-heart'></i>
+                    </button>
+                </div>
+                <div class="product-info">
+                    <h3 class="product-title">solder</h3>
+                    <p class="product-description">solderpremium.</p>
+                    <div class="product-price">
+                        <span class="current-price">Rp 150.000</span>
+                    </div>
+                    <div class="product-actions">
+                        <button class="add-to-cart-btn" onclick="addToCart(this)">
+                            <i class=''>Beli sekarang</i> 
+                        </button>
+                        <button class="quick-view-btn" onclick="quickView(this)">
+                            <i class='bx bx-cart'></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Product Card 10 -->
+            <div class="product-card" data-id="10">
+                <div class="product-image">
+                    <img src="baju2.jpg.jpg" alt="Baju 2">
+                    <button class="wishlist-btn" onclick="toggleWishlist(this)">
+                        <i class='bx bx-heart'></i>
+                    </button>
+                </div>
+                <div class="product-info">
+                    <h3 class="product-title">Stylish T-Shirt</h3>
+                    <p class="product-description">Kaos dengan desain stylish untuk gaya kasual.</p>
+                    <div class="product-price">
+                        <span class="current-price">Rp 120.000</span>
+                    </div>
+                    <div class="product-actions">
+                        <button class="add-to-cart-btn" onclick="addToCart(this)">
+                            <i class=''>Beli sekarang</i> 
+                        </button>
+                        <button class="quick-view-btn" onclick="quickView(this)">
+                            <i class='bx bx-cart'></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Product Card 11 -->
+            <div class="product-card" data-id="11">
+                <div class="product-image">
+                    <img src="baju3.jpg.jpg" alt="Baju 3">
+                    <button class="wishlist-btn" onclick="toggleWishlist(this)">
+                        <i class='bx bx-heart'></i>
+                    </button>
+                </div>
+                <div class="product-info">
+                    <h3 class="product-title">Casual Shirt</h3>
+                    <p class="product-description">Kemeja kasual dengan bahan nyaman.</p>
+                    <div class="product-price">
+                        <span class="current-price">Rp 180.000</span>
+                    </div>
+                    <div class="product-actions">
+                        <button class="add-to-cart-btn" onclick="addToCart(this)">
+                            <i class=''>Beli sekarang</i> 
+                        </button>
+                        <button class="quick-view-btn" onclick="quickView(this)">
+                            <i class='bx bx-cart'></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Product Card 12 -->
+            <div class="product-card" data-id="12">
+                <div class="product-image">
+                    <img src="baju4.jpg.jpg" alt="Baju 4">
+                    <button class="wishlist-btn" onclick="toggleWishlist(this)">
+                        <i class='bx bx-heart'></i>
+                    </button>
+                </div>
+                <div class="product-info">
+                    <h3 class="product-title">Trendy Top</h3>
+                    <p class="product-description">Atasan trendy untuk tampilan modern.</p>
+                    <div class="product-price">
+                        <span class="current-price">Rp 140.000</span>
+                    </div>
+                    <div class="product-actions">
+                        <button class="add-to-cart-btn" onclick="addToCart(this)">
+                            <i class=''>Beli sekarang</i> 
+                        </button>
+                        <button class="quick-view-btn" onclick="quickView(this)">
+                            <i class='bx bx-cart'></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Product Card 13 -->
+            <div class="product-card" data-id="13">
+                <div class="product-image">
+                    <img src="baju5.jpg.jpg" alt="Baju 5">
+                    <button class="wishlist-btn" onclick="toggleWishlist(this)">
+                        <i class='bx bx-heart'></i>
+                    </button>
+                </div>
+                <div class="product-info">
+                    <h3 class="product-title">Fashion Blouse</h3>
+                    <p class="product-description">Blouse fashion dengan potongan elegan.</p>
+                    <div class="product-price">
+                        <span class="current-price">Rp 200.000</span>
+                    </div>
+                    <div class="product-actions">
+                        <button class="add-to-cart-btn" onclick="addToCart(this)">
+                            <i class=''>Beli sekarang</i> 
+                        </button>
+                        <button class="quick-view-btn" onclick="quickView(this)">
+                            <i class='bx bx-cart'></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Product Card 14 -->
+            <div class="product-card" data-id="14">
+                <div class="product-image">
+                    <img src="hoodie gelembung.jpg" alt="Hoodie Gelembung">
+                    <button class="wishlist-btn" onclick="toggleWishlist(this)">
+                        <i class='bx bx-heart'></i>
+                    </button>
+                </div>
+                <div class="product-info">
+                    <h3 class="product-title">Bubble Hoodie</h3>
+                    <p class="product-description">Hoodie dengan efek gelembung unik.</p>
+                    <div class="product-price">
+                        <span class="current-price">Rp 350.000</span>
+                    </div>
+                    <div class="product-actions">
+                        <button class="add-to-cart-btn" onclick="addToCart(this)">
+                            <i class=''>Beli sekarang</i> 
+                        </button>
+                        <button class="quick-view-btn" onclick="quickView(this)">
+                            <i class='bx bx-cart'></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Product Card 15 -->
+            <div class="product-card" data-id="15">
+                <div class="product-image">
+                    <img src="hoodiez.jpg" alt="Hoodiez">
+                    <button class="wishlist-btn" onclick="toggleWishlist(this)">
+                        <i class='bx bx-heart'></i>
+                    </button>
+                </div>
+                <div class="product-info">
+                    <h3 class="product-title">Classic Hoodie</h3>
+                    <p class="product-description">Hoodie klasik dengan kualitas tinggi.</p>
+                    <div class="product-price">
+                        <span class="current-price">Rp 300.000</span>
+                    </div>
+                    <div class="product-actions">
+                        <button class="add-to-cart-btn" onclick="addToCart(this)">
+                            <i class=''>Beli sekarang</i> 
+                        </button>
+                        <button class="quick-view-btn" onclick="quickView(this)">
+                            <i class='bx bx-cart'></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Product Card 16 -->
+            <div class="product-card" data-id="16">
+                <div class="product-image">
+                    <img src="jeans.jpg.jpg" alt="Jeans">
+                    <button class="wishlist-btn" onclick="toggleWishlist(this)">
+                        <i class='bx bx-heart'></i>
+                    </button>
+                </div>
+                <div class="product-info">
+                    <h3 class="product-title">Slim Jeans</h3>
+                    <p class="product-description">Celana jeans slim fit untuk gaya street.</p>
+                    <div class="product-price">
+                        <span class="current-price">Rp 250.000</span>
+                    </div>
+                    <div class="product-actions">
+                        <button class="add-to-cart-btn" onclick="addToCart(this)">
+                            <i class=''>Beli sekarang</i> 
+                        </button>
+                        <button class="quick-view-btn" onclick="quickView(this)">
+                            <i class='bx bx-cart'></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Product Card 17 -->
+            <div class="product-card" data-id="17">
+                <div class="product-image">
+                    <img src="jordan.jpg.jpg" alt="Jordan">
+                    <button class="wishlist-btn" onclick="toggleWishlist(this)">
+                        <i class='bx bx-heart'></i>
+                    </button>
+                </div>
+                <div class="product-info">
+                    <h3 class="product-title">Jordan Sneakers</h3>
+                    <p class="product-description">Sepatu Jordan original dengan desain ikonik.</p>
+                    <div class="product-price">
+                        <span class="current-price">Rp 1.500.000</span>
+                    </div>
+                    <div class="product-actions">
+                        <button class="add-to-cart-btn" onclick="addToCart(this)">
+                            <i class=''>Beli sekarang</i> 
+                        </button>
+                        <button class="quick-view-btn" onclick="quickView(this)">
+                            <i class='bx bx-cart'></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Product Card 18 -->
+            <div class="product-card" data-id="18">
+                <div class="product-image">
+                    <img src="jordan2.jpg.jpg.jpg" alt="Jordan 2">
+                    <button class="wishlist-btn" onclick="toggleWishlist(this)">
+                        <i class='bx bx-heart'></i>
+                    </button>
+                </div>
+                <div class="product-info">
+                    <h3 class="product-title">Jordan Retro</h3>
+                    <p class="product-description">Sepatu Jordan retro edisi terbatas.</p>
+                    <div class="product-price">
+                        <span class="current-price">Rp 1.800.000</span>
+                    </div>
+                    <div class="product-actions">
+                        <button class="add-to-cart-btn" onclick="addToCart(this)">
+                            <i class=''>Beli sekarang</i> 
+                        </button>
+                        <button class="quick-view-btn" onclick="quickView(this)">
+                            <i class='bx bx-cart'></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Product Card 19 -->
+            <div class="product-card" data-id="19">
+                <div class="product-image">
+                    <img src="phone.jpg.jpg" alt="Phone">
+                    <button class="wishlist-btn" onclick="toggleWishlist(this)">
+                        <i class='bx bx-heart'></i>
+                    </button>
+                </div>
+                <div class="product-info">
+                    <h3 class="product-title">Smartphone Case</h3>
+                    <p class="product-description">Case smartphone dengan desain protective.</p>
+                    <div class="product-price">
+                        <span class="current-price">Rp 50.000</span>
+                    </div>
+                    <div class="product-actions">
+                        <button class="add-to-cart-btn" onclick="addToCart(this)">
+                            <i class=''>Beli sekarang</i> 
+                        </button>
+                        <button class="quick-view-btn" onclick="quickView(this)">
+                            <i class='bx bx-cart'></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Product Card 20 -->
+            <div class="product-card" data-id="20">
+                <div class="product-image">
+                    <img src="tote.jpg.jpg" alt="Tote">
+                    <button class="wishlist-btn" onclick="toggleWishlist(this)">
+                        <i class='bx bx-heart'></i>
+                    </button>
+                </div>
+                <div class="product-info">
+                    <h3 class="product-title">Canvas Tote</h3>
+                    <p class="product-description">Tas tote kanvas untuk gaya bohemian.</p>
+                    <div class="product-price">
+                        <span class="current-price">Rp 80.000</span>
+                    </div>
+                    <div class="product-actions">
+                        <button class="add-to-cart-btn" onclick="addToCart(this)">
+                            <i class=''>Beli sekarang</i> 
+                        </button>
+                        <button class="quick-view-btn" onclick="quickView(this)">
+                            <i class='bx bx-cart'></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Product Card 21 -->
+            <div class="product-card" data-id="21">
+                <div class="product-image">
+                    <img src="nike Air Force.jpg" alt="Background Art">
+                    <button class="wishlist-btn" onclick="toggleWishlist(this)">
+                        <i class='bx bx-heart'></i>
+                    </button>
+                </div>
+                <div class="product-info">
+                    <h3 class="product-title">nike Air Force</h3>
+                    <p class="product-description">nike Air Force cocok untuk style streetwear.</p>
+                    <div class="product-price">
+                        <span class="current-price">Rp 150.000</span>
+                    </div>
+                    <div class="product-actions">
+                        <button class="add-to-cart-btn" onclick="addToCart(this)">
+                            <i class=''>Beli sekarang</i> 
+                        </button>
+                        <button class="quick-view-btn" onclick="quickView(this)">
+                            <i class='bx bx-cart'></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Product Card 22 -->
+            <div class="product-card" data-id="22">
+                <div class="product-image">
+                    <img src="download (1).jpg" alt="Downloaded Item">
+                    <button class="wishlist-btn" onclick="toggleWishlist(this)">
+                        <i class='bx bx-heart'></i>
+                    </button>
+                </div>
+                <div class="product-info">
+                    <h3 class="product-title">Exclusive Download</h3>
+                    <p class="product-description">Item eksklusif dari koleksi terbaru.</p>
+                    <div class="product-price">
+                        <span class="current-price">Rp 200.000</span>
+                    </div>
+                    <div class="product-actions">
+                        <button class="add-to-cart-btn" onclick="addToCart(this)">
+                            <i class=''>Beli sekarang</i> 
+                        </button>
+                        <button class="quick-view-btn" onclick="quickView(this)">
+                            <i class='bx bx-cart'></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Product Card 23 -->
+            <div class="product-card" data-id="23">
+                <div class="product-image">
+                    <img src="drip.jpg.jpg" alt="Drip">
+                    <button class="wishlist-btn" onclick="toggleWishlist(this)">
+                        <i class='bx bx-heart'></i>
+                    </button>
+                </div>
+                <div class="product-info">
+                    <h3 class="product-title">Drip Accessory</h3>
+                    <p class="product-description">Aksesoris drip untuk gaya streetwear premium.</p>
+                    <div class="product-price">
+                        <span class="current-price">Rp 250.000</span>
+                    </div>
+                    <div class="product-actions">
+                        <button class="add-to-cart-btn" onclick="addToCart(this)">
+                            <i class=''>Beli sekarang</i> 
+                        </button>
+                        <button class="quick-view-btn" onclick="quickView(this)">
+                            <i class='bx bx-cart'></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Product Card 24 -->
+            <div class="product-card" data-id="24">
+                <div class="product-image">
+                    <img src="street.jpg" alt="Street">
+                    <button class="wishlist-btn" onclick="toggleWishlist(this)">
+                        <i class='bx bx-heart'></i>
+                    </button>
+                </div>
+                <div class="product-info">
+                    <h3 class="product-title">Street Style Jacket</h3>
+                    <p class="product-description">Jaket dengan gaya street yang edgy dan modern.</p>
+                    <div class="product-price">
+                        <span class="current-price">Rp 400.000</span>
+                    </div>
+                    <div class="product-actions">
+                        <button class="add-to-cart-btn" onclick="addToCart(this)">
+                          <i class=''>Beli sekarang</i> 
+                        </button>
+                        <button class="quick-view-btn" onclick="quickView(this)">
+                            <i class='bx bx-cart'></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+    <script src="script.js"></script>
+</body>
+</html>
